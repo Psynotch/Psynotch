@@ -1,16 +1,21 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Mohammed Owais 👋</h1>
 
-<!--
-**Psynotch/Psynotch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  I build software that brings ideas to life, one thoughtful detail at a time.
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="assets/swarm.gif" alt="A swarm of cursor agents assembling a profile" width="100%">
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm working with
+
+Flutter · Firebase · Python · OpenCV · MediaPipe · Java
+
+## Featured projects
+
+- **[CampusFlo](https://github.com/Psynotch/CampusFlo)** — a student productivity app built with Flutter and Firebase.
+- **[Sign Language Recognition](https://github.com/Psynotch/Sign_Language_Recognition)** — American Sign Language detection using OpenCV and MediaPipe.
+- **[The Midas Core](https://github.com/Psynotch/The_Midas_Core)** — a Java project for the JPMC Advanced Software Engineering Forage program.
+
+The animated cursor-swarm idea was inspired by [Swarm Rebuild](https://github.com/DhvanilPatel/swarm-cursors). The animation above is an original profile graphic; GitHub READMEs display images but cannot run the project's interactive JavaScript.
