@@ -55,7 +55,7 @@
   <path d="M698 216V206H708 M900 206H910V216 M910 292V302H900 M708 302H698V292" fill="none" stroke="#0b5cad" stroke-width="1.5"/>
   <text x="714" y="232" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="2" fill="#5a6070">COMPUTATIONAL</text>
   <text x="712" y="272" font-family="'Helvetica Neue', 'Segoe UI', ui-sans-serif, -apple-system, Helvetica, Arial, sans-serif" font-weight="300" font-size="38" fill="#14161c">PYTHON</text>
-  <text x="714" y="290" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.5" fill="#0b5cad">NUMERICAL & VISION</text>
+  <text x="714" y="290" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.5" fill="#0b5cad">NUMERICAL &amp; VISION</text>
 </g><g class="ro" style="animation-delay:1.10s">
   <path d="M926 216V206H936 M1128 206H1138V216 M1138 292V302H1128 M936 302H926V292" fill="none" stroke="#0b5cad" stroke-width="1.5"/>
   <text x="942" y="232" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="2" fill="#5a6070">BACKEND</text>
