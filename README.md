@@ -28,8 +28,8 @@
 <details>
 <summary><sub>Reading the instruments</sub></summary>
 
-- **Activity:** GitHub profile statistics rendered dynamically; the card provider may cache results.
-- **Spectral composition:** language distribution across public repositories, not a measure of proficiency or time spent.
+- **Activity:** a custom portfolio illustration, not a live contribution counter.
+- **Spectral composition:** the technology labels highlight selected tools across featured projects, not a measure of proficiency or time spent.
 - **Flight log:** a curated selection of public projects rather than a complete repository inventory.
 - **Privacy:** private repositories are intentionally left out of this public profile summary.
 - **Theme:** the telemetry cards switch between light and dark variants with your GitHub theme.
