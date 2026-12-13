@@ -77,8 +77,6 @@
   <g class="bar-top">
     <rect width="1200" height="56" fill="#0c0d10"/>
     <g class="hud" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="3" fill="#d3d6dd">
-      <text x="36" y="34">MISSION LOG  //  PSYNOTCH</text>
-      <text x="1164" y="34" text-anchor="end">PROFILE SIGNAL  ·  @PSYNOTCH</text>
     </g>
   </g>
   <g class="bar-bot">
