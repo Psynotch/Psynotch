@@ -50,4 +50,5 @@ Also: FLINT / Arb · mpmath · NumPy · Matplotlib · MediaPipe · Jupyter
 ## Community
 
 Part of [GitHub Community GITAM, Hyderabad](https://github.com/Git-HubCommunityGitamHyd).
+
 Part of [Innovation Center, Hyderabad](https://github.com/innovation-center-gitam-hyd).
